@@ -1,0 +1,67 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "nalar-kritis-lint",
+  "description": "Pemeriksa struktur argumen teks berbahasa Indonesia berdasarkan Model Toulmin: mengenali klaim, data, jaminan, dukungan, kualifikasi, dan sanggahan per kalimat dengan penanda wacana yang dapat dijelaskan, lalu memberi umpan balik formatif tentang struktur, bukti, dan pola sesat pikir.",
+  "version": "1.0.0",
+  "dateCreated": "2026-12-19",
+  "dateModified": "2026-12-21",
+  "license": [
+    "https://spdx.org/licenses/Apache-2.0",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ],
+  "codeRepository": "https://github.com/badaruddin-arete/nalar-kritis-lint",
+  "url": "https://badaruddin-arete.github.io/nalar-kritis-lint/",
+  "issueTracker": "https://github.com/badaruddin-arete/nalar-kritis-lint/issues",
+  "programmingLanguage": [
+    "Python"
+  ],
+  "runtimePlatform": [
+    "Python 3.13+"
+  ],
+  "operatingSystem": [
+    "Windows",
+    "Linux",
+    "macOS"
+  ],
+  "softwareRequirements": [
+    "pydantic>=2.11",
+    "rich>=14",
+    "typer>=0.16"
+  ],
+  "keywords": [
+    "argumentasi",
+    "Model Toulmin",
+    "berpikir kritis",
+    "umpan balik menulis",
+    "penambangan argumen",
+    "bahasa Indonesia",
+    "pendidikan"
+  ],
+  "inLanguage": "id",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0003-4546-5522",
+      "identifier": "https://orcid.org/0009-0003-4546-5522",
+      "givenName": "M.",
+      "familyName": "Badaruddin",
+      "alternateName": "badaruddin-arete"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0003-4546-5522"
+  },
+  "copyrightYear": 2026,
+  "developmentStatus": "active",
+  "referencePublication": [
+    "https://doi.org/10.1017/CBO9780511840005",
+    "https://doi.org/10.1162/coli_a_00295",
+    "https://doi.org/10.1162/coli_a_00364",
+    "https://doi.org/10.1016/j.jslw.2022.100892",
+    "https://doi.org/10.3390/educsci15091226",
+    "https://doi.org/10.30998/scope.v5i2.8544",
+    "https://doi.org/10.1002/tea.20035"
+  ]
+}
