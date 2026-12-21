@@ -19,6 +19,10 @@ class GalatBerkas(Exception):
 
 def baca_teks(jalur: Path) -> str:
     """Baca berkas UTF-8 (BOM dibuang, akhir baris CRLF dinormalkan)."""
+    if jalur.is_dir():
+        # Windows menolak membuka folder dengan PermissionError, bukan IsADirectoryError.
+        msg = f"{jalur}: berupa folder, bukan berkas"
+        raise GalatBerkas(msg)
     try:
         if jalur.stat().st_size > BATAS_UKURAN:
             msg = f"{jalur}: berkas lebih besar dari {BATAS_UKURAN:,} bita".replace(",", ".")
@@ -26,9 +30,6 @@ def baca_teks(jalur: Path) -> str:
         data = jalur.read_bytes()
     except FileNotFoundError as e:
         msg = f"{jalur}: berkas tidak ditemukan"
-        raise GalatBerkas(msg) from e
-    except IsADirectoryError as e:
-        msg = f"{jalur}: berupa folder, bukan berkas"
         raise GalatBerkas(msg) from e
     except PermissionError as e:
         msg = f"{jalur}: tidak ada izin membaca"
