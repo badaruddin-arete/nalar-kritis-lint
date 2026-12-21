@@ -7,6 +7,7 @@
 [![Konten: CC BY 4.0](https://img.shields.io/badge/konten-CC%20BY%204.0-lightgrey.svg)](LICENSE-CONTENT)
 [![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB.svg?logo=python&logoColor=white)](pyproject.toml)
 [![Notion: pelacak riset](https://img.shields.io/badge/Notion-pelacak%20riset-000000?logo=notion&logoColor=white)](https://salt-pisces-192.notion.site/43b95901f67181d18ca2d1c6b3ef21a7)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25496166.svg)](https://doi.org/10.5281/zenodo.25496166)
 
 Pemeriksa struktur argumen teks berbahasa Indonesia berdasarkan Model Toulmin. Setiap kalimat diberi label klaim, data, jaminan, dukungan, kualifikasi, atau sanggahan, lalu lima belas aturan menunjuk bagian yang perlu direvisi beserta sarannya.
 
@@ -189,6 +190,8 @@ Teks contoh dan korpus ditulis untuk repositori ini; nama sekolah, survei, dan a
 ## Sitasi
 
 Metadata sitasi tersedia di [CITATION.cff](CITATION.cff) dan [codemeta.json](codemeta.json). Penulis: M. Badaruddin ([ORCID 0009-0003-4546-5522](https://orcid.org/0009-0003-4546-5522)).
+
+DOI Zenodo untuk seluruh versi: [10.5281/zenodo.25496166](https://doi.org/10.5281/zenodo.25496166). DOI arsip versi 1.0.0: [10.5281/zenodo.25496167](https://doi.org/10.5281/zenodo.25496167). Tombol **Cite this repository** di GitHub memakai metadata yang sama.
 
 ## Lisensi
 

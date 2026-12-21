@@ -3,6 +3,7 @@
   "@type": "SoftwareSourceCode",
   "name": "nalar-kritis-lint",
   "description": "Pemeriksa struktur argumen teks berbahasa Indonesia berdasarkan Model Toulmin: mengenali klaim, data, jaminan, dukungan, kualifikasi, dan sanggahan per kalimat dengan penanda wacana yang dapat dijelaskan, lalu memberi umpan balik formatif tentang struktur, bukti, dan pola sesat pikir.",
+  "identifier": "https://doi.org/10.5281/zenodo.25496166",
   "version": "1.0.0",
   "dateCreated": "2026-12-19",
   "dateModified": "2026-12-21",
