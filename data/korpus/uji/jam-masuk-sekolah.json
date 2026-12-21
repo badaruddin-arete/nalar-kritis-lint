@@ -1,0 +1,50 @@
+{
+  "id": "jam-masuk-sekolah",
+  "judul": "Jam Masuk Sekolah yang Lebih Siang",
+  "paragraf": [
+    [
+      {
+        "teks": "Jam masuk sekolah menengah sebaiknya digeser menjadi pukul tujuh tiga puluh.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Saat ini banyak sekolah memulai pelajaran pukul enam empat puluh lima.",
+        "peran": "lain"
+      }
+    ],
+    [
+      {
+        "teks": "Siswa yang rumahnya jauh harus berangkat sebelum matahari terbit.",
+        "peran": "data"
+      },
+      {
+        "teks": "Pada angket kelas yang kami sebarkan, dua pertiga responden tidur kurang dari tujuh jam pada malam sekolah.",
+        "peran": "data"
+      },
+      {
+        "teks": "Artinya, jam pertama sering diikuti siswa yang belum sepenuhnya siap belajar.",
+        "peran": "jaminan"
+      },
+      {
+        "teks": "Guru jam pertama juga merasakan kelas yang lebih lamban.",
+        "peran": "lain"
+      }
+    ],
+    [
+      {
+        "teks": "Sebagian pihak berpendapat bahwa jam masuk yang siang akan membuat jam pulang terlalu sore.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Namun, jam pulang dapat dijaga dengan memadatkan jeda antarpelajaran yang selama ini terlalu panjang.",
+        "peran": "sanggahan"
+      }
+    ],
+    [
+      {
+        "teks": "Oleh karena itu, pergeseran jam masuk patut diuji coba selama satu semester.",
+        "peran": "klaim"
+      }
+    ]
+  ]
+}

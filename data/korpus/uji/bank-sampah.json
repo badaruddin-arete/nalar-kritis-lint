@@ -1,0 +1,50 @@
+{
+  "id": "bank-sampah",
+  "judul": "Bank Sampah di Setiap Sekolah",
+  "paragraf": [
+    [
+      {
+        "teks": "Setiap sekolah perlu mengelola bank sampah sendiri.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Sampah plastik dari kantin menumpuk di tempat pembuangan belakang sekolah setiap pekan.",
+        "peran": "data"
+      }
+    ],
+    [
+      {
+        "teks": "Bank sampah mengajarkan tanggung jawab sekaligus berhitung.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Contohnya, siswa mencatat berat sampah yang disetor, menghitung nilai tukarnya, dan menyusun laporan bulanan.",
+        "peran": "data"
+      },
+      {
+        "teks": "Gagasan ini sesuai dengan tujuan proyek penguatan profil pelajar yang menekankan kepedulian terhadap lingkungan.",
+        "peran": "dukungan"
+      },
+      {
+        "teks": "Kegiatan itu dapat dibagi per kelas secara bergiliran.",
+        "peran": "lain"
+      }
+    ],
+    [
+      {
+        "teks": "Tidak dapat dipungkiri, mengelola bank sampah menambah pekerjaan guru pembina.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Akan tetapi, pengurus OSIS dapat mengambil alih pencatatan harian sehingga guru cukup memeriksa laporan.",
+        "peran": "sanggahan"
+      }
+    ],
+    [
+      {
+        "teks": "Dengan demikian, bank sampah layak menjadi kegiatan rutin sekolah.",
+        "peran": "klaim"
+      }
+    ]
+  ]
+}

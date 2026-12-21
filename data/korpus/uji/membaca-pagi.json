@@ -1,0 +1,46 @@
+{
+  "id": "membaca-pagi",
+  "judul": "Lima Belas Menit Membaca Sebelum Belajar",
+  "paragraf": [
+    [
+      {
+        "teks": "Kegiatan membaca lima belas menit sebelum pelajaran sebaiknya dilanjutkan.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Di kelas kami, jumlah buku yang selesai dibaca bertambah sejak kegiatan ini berjalan.",
+        "peran": "data"
+      }
+    ],
+    [
+      {
+        "teks": "Jika siswa terbiasa membaca setiap hari, maka membaca tidak lagi terasa sebagai tugas.",
+        "peran": "jaminan"
+      },
+      {
+        "teks": "Pilihan bacaan juga dibebaskan.",
+        "peran": "lain"
+      },
+      {
+        "teks": "Misalnya, ada siswa yang memilih komik sejarah dan ada yang memilih novel remaja.",
+        "peran": "data"
+      }
+    ],
+    [
+      {
+        "teks": "Ada anggapan bahwa lima belas menit itu lebih baik dipakai untuk pelajaran inti.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Pendapat tersebut kurang tepat karena kebiasaan membaca justru menopang pemahaman semua pelajaran.",
+        "peran": "sanggahan"
+      }
+    ],
+    [
+      {
+        "teks": "Jadi, kegiatan membaca pagi perlu dipertahankan dan diperkaya koleksinya.",
+        "peran": "klaim"
+      }
+    ]
+  ]
+}

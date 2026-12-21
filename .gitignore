@@ -1,0 +1,31 @@
+# Lingkungan dan tembolok Python
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Hasil bangun dan keluaran pemeriksaan
+build/
+dist/
+*.egg-info/
+_situs/
+rekap-kelas/
+hasil/
+*.sarif
+
+# Tulisan siswa yang nyata tidak disimpan di repositori
+tugas/
+esai-siswa/
+
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

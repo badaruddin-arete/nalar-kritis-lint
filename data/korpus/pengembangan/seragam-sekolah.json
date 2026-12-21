@@ -1,0 +1,54 @@
+{
+  "id": "seragam-sekolah",
+  "judul": "Seragam Sekolah Tetap Diperlukan",
+  "paragraf": [
+    [
+      {
+        "teks": "Seragam sekolah masih diperlukan di jenjang SMP dan SMA.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Pertanyaan ini muncul lagi setiap tahun ajaran baru.",
+        "peran": "lain"
+      }
+    ],
+    [
+      {
+        "teks": "Seragam mengurangi kesenjangan penampilan antarsiswa.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Dalam wawancara kelas di sebuah SMP negeri, sebagian besar siswa mengaku lebih tenang karena tidak perlu memikirkan pakaian setiap pagi.",
+        "peran": "data"
+      },
+      {
+        "teks": "Hal ini menunjukkan bahwa seragam menghemat perhatian siswa untuk urusan yang lebih penting.",
+        "peran": "jaminan"
+      },
+      {
+        "teks": "Gagasan ini sejalan dengan tata tertib sekolah tersebut yang menempatkan kerapian sebagai bagian dari disiplin.",
+        "peran": "dukungan"
+      }
+    ],
+    [
+      {
+        "teks": "Ada pula yang berpendapat bahwa seragam membatasi ekspresi diri siswa.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Akan tetapi, ekspresi diri tetap dapat disalurkan melalui kegiatan seni, organisasi, dan hari tanpa seragam sebulan sekali.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Beberapa sekolah sudah menerapkan hari bebas berpakaian rapi setiap Jumat terakhir.",
+        "peran": "data"
+      }
+    ],
+    [
+      {
+        "teks": "Oleh karena itu, seragam sebaiknya dipertahankan dengan aturan yang lebih lentur.",
+        "peran": "klaim"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kerja-kelompok",
+  "judul": "Kerja Kelompok Perlu Penilaian Individu",
+  "paragraf": [
+    [
+      {
+        "teks": "Menurut saya, nilai kerja kelompok perlu digabung dengan penilaian individu.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Banyak tugas sekolah sekarang dikerjakan dalam kelompok.",
+        "peran": "lain"
+      }
+    ],
+    [
+      {
+        "teks": "Dalam kelompok berisi lima orang, sering hanya dua orang yang benar-benar bekerja.",
+        "peran": "data"
+      },
+      {
+        "teks": "Anggota lain tetap mendapat nilai yang sama.",
+        "peran": "lain"
+      },
+      {
+        "teks": "Hal ini berarti nilai kelompok tidak selalu mencerminkan kemampuan setiap siswa.",
+        "peran": "jaminan"
+      },
+      {
+        "teks": "Sesuai dengan prinsip penilaian yang adil, nilai seharusnya menggambarkan usaha dan capaian masing-masing.",
+        "peran": "dukungan"
+      }
+    ],
+    [
+      {
+        "teks": "Ada yang berpendapat bahwa penilaian individu merusak semangat kerja sama.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Pandangan ini kurang tepat karena penilaian individu justru membuat setiap anggota merasa bertanggung jawab.",
+        "peran": "sanggahan"
+      }
+    ],
+    [
+      {
+        "teks": "Karena itu, guru sebaiknya memakai lembar refleksi pribadi di samping nilai produk kelompok.",
+        "peran": "klaim"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "perpustakaan-digital",
+  "judul": "Perpustakaan Digital untuk Sekolah Kecil",
+  "paragraf": [
+    [
+      {
+        "teks": "Sekolah kecil di daerah sebaiknya memiliki perpustakaan digital.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Banyak sekolah kecil hanya memiliki beberapa rak buku yang jarang diganti.",
+        "peran": "data"
+      },
+      {
+        "teks": "Di sekolah tempat saya magang, koleksi buku bacaan terbaru berasal dari tahun 2015.",
+        "peran": "data"
+      }
+    ],
+    [
+      {
+        "teks": "Jika koleksi tidak bertambah, maka minat baca siswa sulit tumbuh.",
+        "peran": "jaminan"
+      },
+      {
+        "teks": "Perpustakaan digital menjadi jalan keluar yang murah.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Satu komputer dengan koleksi buku elektronik dapat menampung ribuan judul.",
+        "peran": "data"
+      },
+      {
+        "teks": "Koleksi itu dapat diperbarui dari jaringan perpustakaan daerah.",
+        "peran": "lain"
+      }
+    ],
+    [
+      {
+        "teks": "Memang, akses internet di beberapa daerah belum stabil.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Meskipun demikian, koleksi dapat diunduh sekali saat koneksi tersedia lalu dibaca tanpa internet.",
+        "peran": "sanggahan"
+      }
+    ],
+    [
+      {
+        "teks": "Jadi, keterbatasan sinyal bukan alasan untuk menunda perpustakaan digital.",
+        "peran": "klaim"
+      }
+    ]
+  ]
+}

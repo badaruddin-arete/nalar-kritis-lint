@@ -1,0 +1,54 @@
+{
+  "id": "kantin-sehat",
+  "judul": "Kantin Sehat Dimulai dari Daftar Menu",
+  "paragraf": [
+    [
+      {
+        "teks": "Kantin sekolah perlu membatasi minuman manis.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Satu gelas minuman kemasan di kantin kami memuat gula lebih banyak daripada sarapan siswa.",
+        "peran": "data"
+      }
+    ],
+    [
+      {
+        "teks": "Pembatasan ini kemungkinan besar mengubah kebiasaan jajan siswa.",
+        "peran": "klaim"
+      },
+      {
+        "teks": "Misalnya, setelah kantin kelas X mengganti separuh rak minuman dengan air putih, antrean di rak air putih menjadi lebih panjang.",
+        "peran": "data"
+      },
+      {
+        "teks": "Artinya, pilihan yang tersedia ikut membentuk pilihan yang diambil.",
+        "peran": "jaminan"
+      },
+      {
+        "teks": "Siswa tetap boleh membawa minuman dari rumah.",
+        "peran": "lain"
+      }
+    ],
+    [
+      {
+        "teks": "Sebagian orang menganggap pembatasan ini merugikan pedagang kantin.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Namun, pedagang dapat menjual minuman lain seperti susu tawar dan jus tanpa tambahan gula.",
+        "peran": "sanggahan"
+      },
+      {
+        "teks": "Pihak sekolah juga dapat membantu menyusun harga baru.",
+        "peran": "lain"
+      }
+    ],
+    [
+      {
+        "teks": "Dengan demikian, pembatasan minuman manis adalah langkah kecil yang layak dicoba.",
+        "peran": "klaim"
+      }
+    ]
+  ]
+}
